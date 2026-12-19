@@ -1,0 +1,16 @@
+{
+  "schema": "se-theory-structural-explainability-catalog",
+  "source": "se-theory-structural-explainability",
+  "namespace": "se.structural_explainability",
+  "artifact": "structural-explainability-catalog",
+  "reference_paths": [
+    "reference/dependency-registry.toml"
+  ],
+  "reference_artifacts": [
+    {
+      "id": "dependency",
+      "kind": "dependency",
+      "path": "reference/dependency-registry.toml"
+    }
+  ]
+}

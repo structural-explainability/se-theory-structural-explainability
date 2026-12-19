@@ -1,25 +1,34 @@
 # ============================================================
-# .github/workflows/ci-lean.yml (Continuous Integration)
+# .github/workflows/ci-lean.yml (ALL-SE-LEAN-REPOS)
 # ============================================================
-# Updated: 2026-04-28 THEORY VARIANT, ONLY BUILD
+# UPDATED: 2026-10-29
 
-name: CI Lean
+name: CI (SE Lean)
 
 on:
   push:
-    branches: [main]
+    branches: [main] # WHY: Run when pushing to main branch.
   pull_request:
-    branches: [main]
-  workflow_dispatch:
+    branches: [main] # WHY: Run on pull requests targeting main branch.
+  workflow_dispatch: # WHY: Allow manual triggering from Actions tab.
 
-permissions:
+permissions: # WHY: Use least privileges required.
   contents: read
 
+concurrency:
+  group: ci-lean-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+  # WHY: Cancel a running CI check when new code is pushed to the same branch.
+
+env:
+  PYTHONUNBUFFERED: "1" # WHY: Real-time logging.
+  PYTHONIOENCODING: "utf-8" # WHY: Ensure UTF-8 encoding for international characters.
+
 jobs:
-  lean:
+  lean-ci:
     name: Build Lean and export contract
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+    runs-on: ubuntu-latest # WHY: Linux environment matches most production deployments.
+    timeout-minutes: 10 # WHY: Prevent hanging jobs. If over time, likely stuck.
 
     steps:
       # ============================================================
@@ -27,16 +36,84 @@ jobs:
       # ============================================================
 
       - name: A1) Checkout repository code
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+        # WHY: Required so all subsequent steps can access repo files.
 
       - name: A2) Set up Lean toolchain
-        uses: leanprover/lean-action@v1
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          build: false
+          test: false
+          lint: false
+
+      - name: A3) Install uv (with caching and uv.lock awareness)
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+          # WHY: Cache uv-managed artifacts for faster subsequent runs.
+          cache-dependency-glob: "uv.lock"
+          # WHY: Invalidate dependency cache when the committed lockfile changes.
 
       # ============================================================
       # B) BUILD: Compile Lean project
       # ============================================================
-
       - name: B1) Build Lean project
-        run: lake build
-        # WHY: Compiles the Lean formal contract surface.
-        # OBS: Uses the Lean version declared in lean-toolchain.
+        run: lake build --wfail
+        # WHY: Compiles the public Lean theory surface; --wfail fails the build on any warning, including `sorry`.
+
+      - name: B2) Build Lean test surface
+        run: lake test
+        # WHY: Confirms the declared Lean test imports and public surface compile.
+
+      # ============================================================
+      # C) VERIFY: Re-check compiled proofs and audit axioms
+      # ============================================================
+      - name: C1) Detect other SE theory packages
+        id: se-deps
+        run: |
+          if ls -d .lake/packages/se-theory-* > /dev/null 2>&1; then
+            echo "has_se_deps=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "has_se_deps=false" >> "$GITHUB_OUTPUT"
+          fi
+        # WHY: Repos that depend on other SE theory packages share the SE module root, which leanchecker and axiom-audit cannot resolve across packages.
+
+      - name: C2) Re-check compiled proofs with leanchecker
+        if: steps.se-deps.outputs.has_se_deps == 'false'
+        run: lake env leanchecker SE SETest
+        # WHY: Replays every compiled declaration through the Lean kernel again, catching environment tricks the first build could miss.
+
+      - name: C3) Audit axioms
+        if: steps.se-deps.outputs.has_se_deps == 'false'
+        uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          build: false
+          test: false
+          lint: false
+
+      - name: C4) Scan source for axioms (repos with SE theory dependencies)
+        if: steps.se-deps.outputs.has_se_deps == 'true'
+        run: |
+          if grep -rnE '^\s*((public|private|protected|noncomputable)\s+)*axiom\b|native_decide' SE SETest; then
+            echo "Found axiom declarations or native_decide in source."
+            exit 1
+          fi
+          echo "No axiom declarations or native_decide found."
+        # WHY: Fallback for repos where axiom-audit cannot resolve upstream SE modules; upstream repos are audited by their own CI.
+
+      # ============================================================
+      # D) DO FINAL SE PROJECT CHECKS
+      # ============================================================
+      - name: D1) Validate CITATION.cff
+        run: uvx cffconvert --validate
+        # WHY: Catch malformed citation metadata before it reaches the archive record.
+
+      - name: D2) Validate SE manifest
+        run: uvx se-manifest-schema validate-manifest --strict
+        # WHY: Confirm the repository declaration matches the shared manifest schema.
+
+      - name: D3) Check Markdown with markdownlint
+        run: npx markdownlint-cli2
+        # WHY: Run the local Markdown check without --fix so CI never edits files.

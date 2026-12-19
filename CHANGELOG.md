@@ -11,6 +11,47 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Changed
+
+- Update supporting files.
+- Moved to the SE module layout. The public root is
+  `SE.StructuralExplainability`, which re-exports the Neutral Substrate
+  and Identity Regimes surfaces and declares no symbols of its own.
+- Removed the pre-module sources, tests, and reference registries,
+  which no longer matched the current Neutral Substrate and
+  Identity Regimes APIs. The integration surface is pending.
+
+### Planned
+
+- Investigate conditional integration of Identity Regimes with
+  Transformation–Persistence.
+  - Establish explicit correspondences between identity-regime
+    transformation families and Transformation operators.
+  - Reuse classification-lifting and observational results from
+    Transformation–Persistence where their hypotheses apply.
+  - State required identity criteria, field granularity,
+    applicability conditions, and continuation warrants.
+  - Establish conditional cross-theory results without assuming
+    that matching classification labels imply semantic agreement.
+  - Evaluate the resulting models against concrete transformation
+    cases before making scientific adequacy claims.
+
+---
+
+## [0.2.1] - 2026-10-30
+
+### Updated
+
+- Updated the Lean toolchain (see `lean-toolchain`).
+- `rel.ps1`: added `lake clean`, `CITATION.cff` validation, and Markdown lint.
+- `ci-lean.yml`: added `CITATION.cff` validation, SE manifest validation,
+  Markdown lint, and cancellation of superseded runs on the same branch.
+- `leanchecker` and the axiom audit are skipped in this repo because it
+  depends on other SE theory packages. A source scan for `axiom`
+  declarations and `native_decide` runs instead.
+- Updated license notice.
+- Added headers to Lean files.
+
 ---
 
 ## [0.2.0] - 2026-05-02
@@ -55,7 +96,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   - Lean public surface coverage.
 - Added `lean_surface.py` to mirror the exported symbols from `Surface.lean`.
 - Added `paths.py` for repository path helpers used by reference validation.
-- Added `proof-registry.json` as the planned Lean-generated proof metadata artifact.
+- Added `proof-registry.json` as the Lean-generated proof metadata artifact.
 
 ### Changed
 
@@ -76,65 +117,71 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 ## Notes on versioning and releases
 
 - We use **SemVer**:
-  - **MAJOR** – breaking changes to artifact structure or validation semantics
-  - **MINOR** – backward-compatible additions to schema or validation rules
-  - **PATCH** – fixes, documentation, tooling
-- Versions are driven by git tags. Tag `vX.Y.Z` to release.
-- Docs are deployed per version tag and aliased to **latest**.
+  - **MAJOR** - breaking changes
+  - **MINOR** - backward-compatible additions
+  - **PATCH** - fixes, documentation, tooling
+- Versions are driven by git tags.
+- Tag `vX.Y.Z` to release.
+- During `0.x` development, breaking formal-surface changes
+  may occur in a **MINOR** release.
 
 ## Release Procedure (Required)
 
 Follow these steps exactly when creating a new release.
+
+### One-Time Zenodo Authorization
+
+1. Sign in to Zenodo.
+2. Open your profile menu in the upper-right.
+3. Select GitHub.
+4. Click Sync now.
+5. Find structural-explainability/ this repo.
+6. Turn on the repository toggle/slider.
+7. Refresh the page and confirm it appears as enabled.
+8. Zenodo will ingest future GitHub Releases from this repo.
 
 ### Task 1. Update release metadata (manual edits)
 
 1.1. CITATION.cff: update version and date-released
 1.2. lakefile.toml: update version
 1.3. CHANGELOG.md: add section, move unreleased entries, update links
+1.4. pyproject.toml: update version (near top of the file)
 
-### Task 2. Sync and Validate
+### Task 2. Set Up and Validate
 
-Sync reads `CITATION.cff` version and `date-released`
-and updates `pyproject.toml` fallback-version.
+Recommended on Windows. Keep tools updated and check Markdown (requires extra tooling).
 
 ```shell
-.\sit.ps1
-
-elan self update
-lake update
-
-# build Lean (source of truth)
-lake build
-lake test
-
-# validate reference artifacts against declared Lean public surface
-uv run se-theory-reference validate
-uv run se-theory-reference validate --strict
-
-# add / try / regenerate generated JSON artifacts from reference TOML
-uv run se-theory-reference scaffold
-uv run se-theory-reference scaffold --dry-run
-uv run se-theory-reference scaffold --overwrite
-
-# regenerate / check generated JSON artifacts from reference TOML
-uv run se-theory-reference export
-uv run se-theory-reference export --check
-
-# build / verify generated reference catalog
-uv run se-theory-reference catalog
-uv run se-theory-reference catalog --check
-
-# inspect resolved repo configuration and reference declarations
-uv run se-theory-reference inspect
-
-# validate SE manifest file
-uvx se-manifest-schema validate-manifest --path SE_MANIFEST.toml --strict
-
-# type checks, tests, docs
-uv run python -m pyright
-uv run python -m pytest
-uv run python -m zensical build
+git update-git-for-windows
+uv self update
+uvx pup-clean@latest
+uvx pup-clean@latest --delete
+npx markdownlint-cli2 --fix
 ```
+
+Required. Update GitHub Actions and
+pin all action references to specific vx.y.z SHAs.
+Then audit the resulting GitHub configuration
+for security findings.
+Informational/ignored and some suppressed are fine.
+
+```shell
+uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
+uvx zizmor@latest .github/
+```
+
+Always last. Get situated for release.
+If Mac/linux, use `bash sit.sh`.
+
+```shell
+./rel.ps1
+./sit.ps1
+uvx cffconvert --validate
+uvx --with packaging validate-pyproject pyproject.toml
+uvx se-manifest-schema validate-manifest --strict
+```
+
+Review all generated and modified files before committing.
 
 ### Task 3. Commit, tag, push
 
@@ -163,8 +210,8 @@ Run this after `git push origin vX.Y.Z`; it will fail before that point.
 ## Only As Needed (delete a tag)
 
 ```shell
-git tag -d vX.Z.Y
-git push origin :refs/tags/vX.Z.Y
+git tag -d vX.Y.Z
+git push origin :refs/tags/vX.Y.Z
 ```
 
 ## Links

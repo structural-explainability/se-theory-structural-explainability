@@ -12,8 +12,8 @@ message: "If you use this work, please cite it using the metadata in CITATION.cf
 type: software
 
 title: "SE Theory: Structural Explainability"
-version: "0.2.0"
-date-released: "2026-05-02"
+version: "0.2.1" # CUSTOM: Updated to match the current release version of the project
+date-released: "2026-10-30" # CUSTOM: Updated to match the current release date of the project
 
 authors:
   - family-names: Case
@@ -24,23 +24,32 @@ authors:
 repository-code: "https://github.com/structural-explainability/se-theory-structural-explainability"
 url: "https://github.com/structural-explainability/se-theory-structural-explainability"
 
-license: MIT
+license: Apache-2.0
 
 abstract: >
-  Lean 4 formalization of Structural Explainability integration.
-  This repository composes the neutral structural substrate and
-  identity regimes into cross-cutting theorems, traceability
-  relationships, and system-level structural invariants.
-  It does not define substrate primitives, identity regimes,
-  persistence behavior, domain semantics, or operational validation.
+  Planned Lean 4 formalization of the integration layer of
+  Structural Explainability. The theory investigates how
+  independently defined structural components, including neutral
+  substrates and identity regimes, can be composed under explicit
+  compatibility and admissibility conditions. Its proposed scope
+  includes cross-theory relationships, shared proof obligations,
+  traceability between formal commitments, and structural invariants
+  that arise from their composition. The objective is to establish
+  conditions under which separately verified theories can support
+  coherent system-level conclusions without introducing unstated
+  assumptions. The repository does not redefine substrate
+  primitives, identity regimes, persistence behavior, domain
+  semantics, or operational validation.
 
 keywords:
   - structural-explainability
-  - integration
+  - theory-integration
+  - theory-composition
+  - compatibility
+  - admissibility
+  - proof-obligations
   - traceability
+  - structural-invariants
   - lean4
   - theorem-proving
   - formal-verification
-  - composition
-  - invariants
-  - proof-carrying

@@ -3,8 +3,9 @@
 # ============================================================
 # Theory reference configuration.
 #
-# WHY: The theory repository owns Lean source, reference TOML, and exported
-# JSON artifacts. The reusable kit owns validation, export, catalog, scaffold,
+# WHY: The theory repository owns Lean source, reference TOML,
+# and exported JSON artifacts.
+# The reusable kit owns validation, export, catalog, scaffold,
 # and inspection machinery.
 
 schema = "se-theory-reference"
@@ -21,19 +22,14 @@ description = "Structural Explainability theory repository for Structural Explai
 # === Lean Public Surface ===
 
 [lean]
-root_module = "SE.StructuralExplainability"
+root_module = "SE"
+
 public_modules = [
-  "SE.StructuralExplainability",
-  "SE.StructuralExplainability.Core",
-  "SE.StructuralExplainability.Spec",
-  "SE.StructuralExplainability.Surface",
+    "SE",
+    "SE.StructuralExplainability",
 ]
 
-test_modules = [
-  "TestAll",
-  "TestBasic",
-  "TestRegime",
-]
+test_modules = ["SETest"]
 
 # === Reference Artifacts ===
 
@@ -46,23 +42,18 @@ root = "reference"
 root = "data/structural-explainability"
 
 # === Surface-Kind Mapping ===
+#
+# The integration surface is pending. The theory currently declares no
+# types, predicates, theorems, or witnesses, so only its dependencies
+# are registered.
 
 [surface_kinds]
-axiom = "reference/substrate-axioms.toml"
 dependency = "reference/dependency-registry.toml"
-predicate = "reference/substrate-predicates.toml"
-requirement = "reference/substrate-requirements.toml"
-theorem = "reference/substrate-theorems.toml"
-traceability = "reference/traceability-registry.toml"
-type = "reference/substrate-types.toml"
 
 # === Export Mapping ===
+#
+# Every JSON artifact below is generated; do not hand-edit data/structural-explainability.
 
 [export_map]
-axiom = "data/structural-explainability/substrate-axiom-registry.json"
 catalog = "data/structural-explainability/structural-explainability-catalog.json"
-predicate = "data/structural-explainability/substrate-predicate-registry.json"
-requirement = "data/structural-explainability/substrate-requirement-registry.json"
-theorem = "data/structural-explainability/substrate-theorem-registry.json"
-traceability = "data/structural-explainability/traceability-registry.json"
-type = "data/structural-explainability/substrate-type-registry.json"
+dependency = "data/structural-explainability/dependency-registry.json"

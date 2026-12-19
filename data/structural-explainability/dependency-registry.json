@@ -1,0 +1,31 @@
+{
+  "schema": "se-theory-structural-explainability-dependency-registry",
+  "source": "se-theory-structural-explainability",
+  "namespace": "se.structural_explainability",
+  "artifact": "dependency-registry",
+  "reference_artifact": "dependency-registry",
+  "reference_path": "reference/dependency-registry.toml",
+  "dependency": [
+    {
+      "id": "se-manifest-schema",
+      "target_repo": "se-manifest-schema",
+      "dependency_kind": "schema",
+      "required": true,
+      "description": "Structural Explainability theory declares repository conformance through the shared SE manifest schema."
+    },
+    {
+      "id": "se-theory-identity-regimes",
+      "target_repo": "se-theory-identity-regimes",
+      "dependency_kind": "formal-theory",
+      "required": true,
+      "description": "Structural Explainability theory depends on the identity-regimes theory surface."
+    },
+    {
+      "id": "se-theory-neutral-substrate",
+      "target_repo": "se-theory-neutral-substrate",
+      "dependency_kind": "formal-theory",
+      "required": true,
+      "description": "Structural Explainability theory depends on the neutral substrate theory surface."
+    }
+  ]
+}

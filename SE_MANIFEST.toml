@@ -3,7 +3,7 @@
 # ============================================================
 
 schema = "se-manifest-schema"
-schema_version = "0.5.1"
+schema_version = "0.6.1"
 schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
 
 # === Framework Context ===
@@ -35,8 +35,8 @@ role = "theory"
 [depends]
 # Required upstream theory repositories.
 required = [
-  { repository = "se-theory-neutral-substrate", kind = "semantic", version = "v0.11.0" },
-  { repository = "se-theory-identity-regimes", kind = "semantic", version = "v0.1.1" },
+  { repository = "se-theory-neutral-substrate", kind = "semantic" },
+  { repository = "se-theory-identity-regimes", kind = "semantic"},
 ]
 
 # Optional upstream repository dependencies.
@@ -54,7 +54,6 @@ artifacts = [
   "integration-theorems",
   "noncollapse-results",
   "traceability-structure",
-  "contract-alignment",
 ]
 
 # === Scope ===
