@@ -1,5 +1,5 @@
 ---
-title: SE Theory: Structural Explainability
+title: "SE Theory: Structural Explainability"
 ---
 
 <meta http-equiv="refresh" content="0; url=./en/">

@@ -11,16 +11,6 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
-### Changed
-
-- Update supporting files.
-- Moved to the SE module layout. The public root is
-  `SE.StructuralExplainability`, which re-exports the Neutral Substrate
-  and Identity Regimes surfaces and declares no symbols of its own.
-- Removed the pre-module sources, tests, and reference registries,
-  which no longer matched the current Neutral Substrate and
-  Identity Regimes APIs. The integration surface is pending.
-
 ### Planned
 
 - Investigate conditional integration of Identity Regimes with
@@ -35,6 +25,25 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
     that matching classification labels imply semantic agreement.
   - Evaluate the resulting models against concrete transformation
     cases before making scientific adequacy claims.
+
+---
+
+## [0.3.0] - 2026-12-24
+
+### Changed
+
+- Update supporting files.
+- Moved to the SE module layout. The public root is
+  `SE.StructuralExplainability`, which re-exports the Neutral Substrate
+  and Identity Regimes surfaces and declares no symbols of its own.
+- Removed the pre-module sources, tests, and reference registries,
+  which no longer matched the current Neutral Substrate and
+  Identity Regimes APIs. The integration surface is pending.
+
+### Fixed
+
+- Documentation site: quoted the page title so the site builds.
+- Lean API documentation: made the shared `SE` modules visible to doc-gen4.
 
 ---
 
@@ -216,6 +225,7 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.3.0
 [0.2.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.2.0
 [0.1.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.1.0
