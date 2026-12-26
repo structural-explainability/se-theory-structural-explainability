@@ -10,6 +10,7 @@ traceability, and related structural properties.
 Lean source files are authoritative for formal definitions,
 predicates, assumptions, theorems, and proof obligations.
 
+- [Leanguish Readings](https://structural-explainability.github.io/se-theory-structural-explainability/leanguish/)
 - [GitHub Repository](https://github.com/structural-explainability/se-theory-structural-explainability)
 - [Research Doubts and Open Questions](https://github.com/structural-explainability/se-theory-structural-explainability/blob/main/DOUBTS.md)
 - [Research Decisions](https://github.com/structural-explainability/se-theory-structural-explainability/blob/main/DECISIONS.md)
