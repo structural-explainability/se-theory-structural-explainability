@@ -27,9 +27,10 @@ Structural Explainability theory is intended to integrate neutral structural
 foundations, identity regimes, and traceability, in order to investigate the
 conditions under which such explanations can be formally established. This
 repository brings together the Neutral Substrate and Identity Regimes
-theories. Its first integration theorems connect Persistence, which studies
-what commitments require about sameness, with Structural Assurability, which
-studies when evidence resolves a claim.
+theories. Its integration theorems connect Structural Assurability, which
+studies when evidence resolves a claim, with Persistence, which studies what
+commitments require about sameness, and with Operational Identity, which
+studies what the observed values of records establish about sameness.
 """
 
 # === Reading Order ===
@@ -39,6 +40,7 @@ studies when evidence resolves a claim.
 start = [
     "SE.StructuralExplainability.guaranteesSettlement_iff_claimResolvedBy",
     "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins",
+    "SE.StructuralExplainability.claimResolvedBy_values_iff_not_undetermined",
 ]
 
 # Other names that deserve emphasis.

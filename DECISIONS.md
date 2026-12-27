@@ -18,10 +18,9 @@ An import, a shared word, or a similar definition is not a proved connection.
 
 ## Dependencies
 
-This theory may depend on Persistence and Structural Assurability when an
-integration theorem requires it.
-Persistence and Structural Assurability remain independent of each other
-and do not depend on this theory.
+This theory may depend on another theory when an integration theorem requires it.
+Persistence and Structural Assurability remain independent of each other,
+and no theory listed here depends on this one.
 
 ## Persistence and Structural Assurability
 
@@ -35,6 +34,19 @@ and the observation is the answers to sameness queries.
 Both definitions are kept.
 The correspondence is proved here and is not assumed.
 No third version is defined in this theory.
+
+## Operational Identity and Structural Assurability
+
+Operational Identity's judgments from observed values are also a case of
+Structural Assurability's general definitions.
+Here a world is an identity relation together with a value for every record,
+and the observation is the values of the records that are looked at.
+
+The values are treated as an observation of a world, not only as a constraint
+on identity relations.
+That is what allows a statement about every possible choice of records.
+
+Both definitions are kept, for the same reason as above.
 
 ## Traceability
 

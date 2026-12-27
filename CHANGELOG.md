@@ -11,6 +11,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+---
+
+## [0.5.0] - 2026-12-27
+
 ### Added
 
 - `PersistenceAssurability.lean`: the first integration theorems.
@@ -18,13 +22,19 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   Structural Assurability, for admissible identity relations and answers to
   sameness queries. The required, forbidden, and undetermined judgments
   correspond as well, for consistent commitments.
-- Direct dependencies on Persistence v0.10.0 and
-  Structural Assurability v0.5.0.
+- `OperationalIdentityAssurability.lean`: Operational Identity's judgments from
+  observed values (sameness settled, distinctness settled, open, inconsistent)
+  correspond to Structural Assurability's judgments at that observation.
+  Looking at any chosen records is guaranteed to resolve a sameness claim
+  exactly when the commitments do not leave it undetermined.
+- Direct dependencies on Persistence v0.10.0, Structural Assurability v0.5.0,
+  and Operational Identity v0.2.0.
 - Reference tables for the theorems and the translations they use.
 - `DECISIONS.md`.
 
 ### Fixed
 
+- Documentation site: the Lean API build includes each theory this one depends on.
 - `README.md`: the documentation badge, the import, the repository to clone,
   and the setup commands.
 - `docs/en/index.md`: the link to `DECISIONS.md`, which did not exist,
@@ -259,7 +269,8 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.5.0
 [0.4.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.4.0
 [0.3.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.3.0
 [0.2.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.2.0

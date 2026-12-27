@@ -28,6 +28,13 @@
       "description": "Structural Explainability theory depends on the neutral substrate theory surface."
     },
     {
+      "id": "se-theory-operational-identity",
+      "target_repo": "se-theory-operational-identity",
+      "dependency_kind": "formal-theory",
+      "required": true,
+      "description": "Structural Explainability theory depends on the operational identity theory surface for judgments of sameness from observed record values."
+    },
+    {
       "id": "se-theory-persistence",
       "target_repo": "se-theory-persistence",
       "dependency_kind": "formal-theory",

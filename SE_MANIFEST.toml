@@ -41,6 +41,7 @@ required = [
   { repository = "se-theory-identity-regimes", kind = "semantic"},
   { repository = "se-theory-persistence", kind = "semantic" },
   { repository = "se-theory-structural-assurability", kind = "semantic" },
+  { repository = "se-theory-operational-identity", kind = "semantic" },
 ]
 
 # Optional upstream repository dependencies.
@@ -78,12 +79,28 @@ reason = "Machine-checked correspondence between settlement of sameness in Persi
 
 # === Scope ===
 
+[provides.formalization.operational_identity_assurability]
+kind = "lean-theorem-set"
+status = "canonical"
+symbols = [
+  "SE.StructuralExplainability.observe_eq_observedValues_iff_completes",
+  "SE.StructuralExplainability.compatibleIdentity_iff_exists_world",
+  "SE.StructuralExplainability.realizable_iff_not_evidenceInconsistent",
+  "SE.StructuralExplainability.decidedTrueAt_iff_samenessSettled",
+  "SE.StructuralExplainability.decidedFalseAt_iff_distinctnessSettled",
+  "SE.StructuralExplainability.undeterminedAt_iff_identityOpen",
+  "SE.StructuralExplainability.claimResolvedBy_values_iff_not_undetermined",
+]
+path = "SE/StructuralExplainability/OperationalIdentityAssurability.lean"
+reason = "Machine-checked correspondence between judgments of sameness from observed values in Operational Identity and claim resolution in Structural Assurability."
+
 [scope]
 includes = [
   "structural explainability theorem integration",
   "traceability from explanation claims to formal sources",
   "integration of neutral substrate and identity-regime theory",
   "correspondence between persistence judgments and claim resolution by evidence",
+  "correspondence between operational identity judgments and claim resolution by evidence",
   "non-collapse structure across regimes and transformations",
   "formal alignment between theory repos and downstream contract artifacts",
   "machine-checked Lean theorems",

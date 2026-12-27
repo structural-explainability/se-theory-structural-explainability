@@ -45,3 +45,39 @@ lean_symbol = "SE.StructuralExplainability.noObservation"
 lean_kind = "abbrev"
 source_module = "SE.StructuralExplainability.PersistenceAssurability"
 description = "The observation that reveals nothing. Only the commitments constrain the worlds."
+
+[vocabulary.RecordWorlds]
+order = 5
+id = "RecordWorlds"
+name = "Record worlds"
+lean_symbol = "SE.StructuralExplainability.recordWorlds"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "The possible worlds for records with values: an admissible identity relation and a value for every record, where identical records have equal values."
+
+[vocabulary.RecordSamenessClaim]
+order = 6
+id = "RecordSamenessClaim"
+name = "Record sameness claim"
+lean_symbol = "SE.StructuralExplainability.recordSamenessClaim"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "The claim that records x and y are the same individual."
+
+[vocabulary.ValueObservation]
+order = 7
+id = "ValueObservation"
+name = "Value observation"
+lean_symbol = "SE.StructuralExplainability.valueObservation"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "The observation consisting of the values of the records in A."
+
+[vocabulary.ObservedValues]
+order = 8
+id = "ObservedValues"
+name = "Observed values"
+lean_symbol = "SE.StructuralExplainability.observedValues"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "The values in a partial observation, for the records that were observed."

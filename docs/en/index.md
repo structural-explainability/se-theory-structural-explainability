@@ -44,6 +44,27 @@ The theorems in `SE.StructuralExplainability.PersistenceAssurability` connect th
 These results assume that queries are fixed in advance and that answers are complete and truthful.
 The last result places no limit on the number of individuals.
 
+## Operational Identity and Structural Assurability
+
+Operational Identity studies what the observed values of records establish about
+which records are the same.
+The theorems in `SE.StructuralExplainability.OperationalIdentityAssurability` connect it
+with Structural Assurability.
+
+- Sameness settled, distinctness settled, and open correspond to
+  decided true, decided false, and undetermined at the observed values.
+- Looking at the values of any chosen records is guaranteed to resolve sameness
+  exactly when the commitments do not leave it undetermined.
+  The choice of records makes no difference.
+
+A particular observation may still settle the claim:
+an observed difference can establish that two records are distinct.
+
+These results assume that identical records have equal values.
+They do not assume that matching values imply identity,
+and they place no limit on the number of individuals.
+Under other assumptions the limit may not hold.
+
 ## Scope
 
 Repository scope is defined in `SE_MANIFEST.toml`.

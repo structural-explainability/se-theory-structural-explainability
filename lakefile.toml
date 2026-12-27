@@ -13,7 +13,7 @@
 # ============================================================
 
 name = "se-theory-structural-explainability"
-version = "0.4.0" # CUSTOM: Sets the current release version
+version = "0.5.0" # CUSTOM: Sets the current release version
 license = "Apache-2.0"
 
 # ============================================================
@@ -47,6 +47,11 @@ rev = "v0.10.0"
 name = "se-theory-structural-assurability"
 git = "https://github.com/structural-explainability/se-theory-structural-assurability"
 rev = "v0.5.0"
+
+[[require]]
+name = "se-theory-operational-identity"
+git = "https://github.com/structural-explainability/se-theory-operational-identity"
+rev = "v0.2.0"
 
 
 # ============================================================

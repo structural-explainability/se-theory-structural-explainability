@@ -2,6 +2,17 @@
  "packagesDir": ".lake/packages",
  "packages":
  [{"url":
+   "https://github.com/structural-explainability/se-theory-operational-identity",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "c453d49ff839b3ba78ee6c1d1493ec71cc5e1e5f",
+   "name": "«se-theory-operational-identity»",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "v0.2.0",
+   "inherited": false,
+   "configFile": "lakefile.toml"},
+  {"url":
    "https://github.com/structural-explainability/se-theory-structural-assurability",
    "type": "git",
    "subDir": null,

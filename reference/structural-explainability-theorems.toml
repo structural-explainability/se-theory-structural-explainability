@@ -81,3 +81,66 @@ lean_symbol = "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins"
 lean_kind = "theorem"
 source_module = "SE.StructuralExplainability.PersistenceAssurability"
 description = "When the commitments leave open whether x and y are the same, answers to sameness queries resolve that claim exactly when some query joins the two. No limit is placed on the number of individuals."
+
+[theorem.ObserveEqObservedValuesIffCompletes]
+order = 9
+id = "ObserveEqObservedValuesIffCompletes"
+name = "A world matches the observation when it completes it"
+lean_symbol = "SE.StructuralExplainability.observe_eq_observedValues_iff_completes"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "A world produces the observed values exactly when its values complete them."
+
+[theorem.CompatibleIdentityIffExistsWorld]
+order = 10
+id = "CompatibleIdentityIffExistsWorld"
+name = "Compatible identities are possible worlds"
+lean_symbol = "SE.StructuralExplainability.compatibleIdentity_iff_exists_world"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "An identity relation is compatible with the evidence exactly when some admissible world has that relation and produces the observed values."
+
+[theorem.RealizableIffNotEvidenceInconsistent]
+order = 11
+id = "RealizableIffNotEvidenceInconsistent"
+name = "Realizable means the evidence is not inconsistent"
+lean_symbol = "SE.StructuralExplainability.realizable_iff_not_evidenceInconsistent"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "Some admissible world produces the observed values exactly when the evidence is not inconsistent."
+
+[theorem.DecidedTrueAtIffSamenessSettled]
+order = 12
+id = "DecidedTrueAtIffSamenessSettled"
+name = "Decided true means sameness settled"
+lean_symbol = "SE.StructuralExplainability.decidedTrueAt_iff_samenessSettled"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "Sameness is decided true at the observed values exactly when Operational Identity counts sameness as settled."
+
+[theorem.DecidedFalseAtIffDistinctnessSettled]
+order = 13
+id = "DecidedFalseAtIffDistinctnessSettled"
+name = "Decided false means distinctness settled"
+lean_symbol = "SE.StructuralExplainability.decidedFalseAt_iff_distinctnessSettled"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "Sameness is decided false at the observed values exactly when Operational Identity counts distinctness as settled."
+
+[theorem.UndeterminedAtIffIdentityOpen]
+order = 14
+id = "UndeterminedAtIffIdentityOpen"
+name = "Undetermined means identity open"
+lean_symbol = "SE.StructuralExplainability.undeterminedAt_iff_identityOpen"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "Sameness is undetermined at the observed values exactly when Operational Identity counts it as open."
+
+[theorem.ClaimResolvedByValuesIffNotUndetermined]
+order = 15
+id = "ClaimResolvedByValuesIffNotUndetermined"
+name = "Values resolve sameness only when commitments already do"
+lean_symbol = "SE.StructuralExplainability.claimResolvedBy_values_iff_not_undetermined"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
+description = "Looking at the values of any chosen records is guaranteed to resolve whether x and y are the same exactly when the commitments do not leave it undetermined. The choice of records makes no difference."
