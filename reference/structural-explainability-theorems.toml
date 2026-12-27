@@ -1,0 +1,83 @@
+# ============================================================
+# Structural Explainability Theorems
+# se-theory-structural-explainability
+# ============================================================
+# Public integration theorems for the Structural Explainability theory.
+
+schema = "se-theorem-registry-1"
+kind = "theorem"
+repo = "se-theory-structural-explainability"
+surface_module = "SE.StructuralExplainability"
+namespace = "SE.StructuralExplainability"
+
+[theorem.SameAnswersIffIndistinguishable]
+order = 1
+id = "SameAnswersIffIndistinguishable"
+name = "Same answers means indistinguishable"
+lean_symbol = "SE.StructuralExplainability.sameAnswers_iff_indistinguishable"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "Two identity relations give the same answers exactly when they are indistinguishable to an observer who sees only those answers."
+
+[theorem.SettledByAnswersIffSettledAt]
+order = 2
+id = "SettledByAnswersIffSettledAt"
+name = "Settled by answers means settled at the observation"
+lean_symbol = "SE.StructuralExplainability.settledByAnswers_iff_settledAt"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "The answers of an admissible relation settle whether x and y are the same exactly when that claim is settled at the observation of those answers."
+
+[theorem.MaySettleIffExistsSettledAt]
+order = 3
+id = "MaySettleIffExistsSettledAt"
+name = "May settle means settled at some observation"
+lean_symbol = "SE.StructuralExplainability.maySettle_iff_exists_settledAt"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "Queries may settle whether x and y are the same exactly when that claim is settled at some observation of their answers."
+
+[theorem.GuaranteesSettlementIffClaimResolvedBy]
+order = 4
+id = "GuaranteesSettlementIffClaimResolvedBy"
+name = "Guaranteed settlement means a resolved claim"
+lean_symbol = "SE.StructuralExplainability.guaranteesSettlement_iff_claimResolvedBy"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "Queries guarantee settlement of whether x and y are the same exactly when their answers resolve that claim."
+
+[theorem.DecidedTrueAtIffRequired]
+order = 5
+id = "DecidedTrueAtIffRequired"
+name = "Decided true means consistent and required"
+lean_symbol = "SE.StructuralExplainability.decidedTrueAt_iff_required"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "With no further observation, sameness is decided true exactly when the commitments are consistent and require it."
+
+[theorem.DecidedFalseAtIffForbidden]
+order = 6
+id = "DecidedFalseAtIffForbidden"
+name = "Decided false means consistent and forbidden"
+lean_symbol = "SE.StructuralExplainability.decidedFalseAt_iff_forbidden"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "With no further observation, sameness is decided false exactly when the commitments are consistent and forbid it."
+
+[theorem.UndeterminedAtIffUndetermined]
+order = 7
+id = "UndeterminedAtIffUndetermined"
+name = "Undetermined in both theories"
+lean_symbol = "SE.StructuralExplainability.undeterminedAt_iff_undetermined"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "With no further observation, sameness is undetermined in Structural Assurability exactly when the commitments are consistent and leave it undetermined in Persistence."
+
+[theorem.ClaimResolvedByIffExistsJoins]
+order = 8
+id = "ClaimResolvedByIffExistsJoins"
+name = "Resolved exactly when a query joins the pair"
+lean_symbol = "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "When the commitments leave open whether x and y are the same, answers to sameness queries resolve that claim exactly when some query joins the two. No limit is placed on the number of individuals."

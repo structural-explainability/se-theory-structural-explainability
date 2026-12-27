@@ -39,6 +39,8 @@ role = "theory"
 required = [
   { repository = "se-theory-neutral-substrate", kind = "semantic" },
   { repository = "se-theory-identity-regimes", kind = "semantic"},
+  { repository = "se-theory-persistence", kind = "semantic" },
+  { repository = "se-theory-structural-assurability", kind = "semantic" },
 ]
 
 # Optional upstream repository dependencies.
@@ -58,6 +60,22 @@ artifacts = [
   "traceability-structure",
 ]
 
+[provides.formalization.persistence_assurability]
+kind = "lean-theorem-set"
+status = "canonical"
+symbols = [
+  "SE.StructuralExplainability.sameAnswers_iff_indistinguishable",
+  "SE.StructuralExplainability.settledByAnswers_iff_settledAt",
+  "SE.StructuralExplainability.maySettle_iff_exists_settledAt",
+  "SE.StructuralExplainability.guaranteesSettlement_iff_claimResolvedBy",
+  "SE.StructuralExplainability.decidedTrueAt_iff_required",
+  "SE.StructuralExplainability.decidedFalseAt_iff_forbidden",
+  "SE.StructuralExplainability.undeterminedAt_iff_undetermined",
+  "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins",
+]
+path = "SE/StructuralExplainability/PersistenceAssurability.lean"
+reason = "Machine-checked correspondence between settlement of sameness in Persistence and claim resolution in Structural Assurability."
+
 # === Scope ===
 
 [scope]
@@ -65,6 +83,7 @@ includes = [
   "structural explainability theorem integration",
   "traceability from explanation claims to formal sources",
   "integration of neutral substrate and identity-regime theory",
+  "correspondence between persistence judgments and claim resolution by evidence",
   "non-collapse structure across regimes and transformations",
   "formal alignment between theory repos and downstream contract artifacts",
   "machine-checked Lean theorems",

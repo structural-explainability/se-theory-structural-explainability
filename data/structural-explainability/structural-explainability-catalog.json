@@ -4,13 +4,25 @@
   "namespace": "se.structural_explainability",
   "artifact": "structural-explainability-catalog",
   "reference_paths": [
-    "reference/dependency-registry.toml"
+    "reference/dependency-registry.toml",
+    "reference/structural-explainability-vocabulary.toml",
+    "reference/structural-explainability-theorems.toml"
   ],
   "reference_artifacts": [
     {
       "id": "dependency",
       "kind": "dependency",
       "path": "reference/dependency-registry.toml"
+    },
+    {
+      "id": "vocabulary",
+      "kind": "vocabulary",
+      "path": "reference/structural-explainability-vocabulary.toml"
+    },
+    {
+      "id": "theorem",
+      "kind": "theorem",
+      "path": "reference/structural-explainability-theorems.toml"
     }
   ]
 }

@@ -26,16 +26,20 @@ installed component retains its identity.
 Structural Explainability theory is intended to integrate neutral structural
 foundations, identity regimes, and traceability, in order to investigate the
 conditions under which such explanations can be formally established. This
-repository currently brings together the Neutral Substrate and Identity
-Regimes theories. It does not yet declare definitions or theorems of its
-own.
+repository brings together the Neutral Substrate and Identity Regimes
+theories. Its first integration theorems connect Persistence, which studies
+what commitments require about sameness, with Structural Assurability, which
+studies when evidence resolves a claim.
 """
 
 # === Reading Order ===
 
 [reading]
 # A few names to read first, in order.
-start = []
+start = [
+    "SE.StructuralExplainability.guaranteesSettlement_iff_claimResolvedBy",
+    "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins",
+]
 
 # Other names that deserve emphasis.
 highlight = []

@@ -38,6 +38,16 @@ name = "se-theory-identity-regimes"
 git = "https://github.com/structural-explainability/se-theory-identity-regimes"
 rev = "v0.10.0"
 
+[[require]]
+name = "se-theory-persistence"
+git = "https://github.com/structural-explainability/se-theory-persistence"
+rev = "v0.10.0"
+
+[[require]]
+name = "se-theory-structural-assurability"
+git = "https://github.com/structural-explainability/se-theory-structural-assurability"
+rev = "v0.5.0"
+
 
 # ============================================================
 # === PUBLIC LIBRARY ===
@@ -57,7 +67,7 @@ rev = "v0.10.0"
 [[lean_lib]]
 name = "SE.StructuralExplainability"
 roots = ["SE.StructuralExplainability"]
-globs = ["SE", "SE.StructuralExplainability"] # CUSTOM: no submodules yet; restore ".*" when SE/StructuralExplainability/ exists
+globs = ["SE", "SE.StructuralExplainability.*"]
 
 # ============================================================
 # === TEST LIBRARY ===
@@ -67,4 +77,4 @@ globs = ["SE", "SE.StructuralExplainability"] # CUSTOM: no submodules yet; resto
 [[lean_lib]]
 name = "SETest"
 roots = ["SETest.StructuralExplainability"]
-globs = ["SETest", "SETest.StructuralExplainability"] # CUSTOM: no submodules yet; restore ".*" when SETest/StructuralExplainability/ exists
+globs = ["SETest", "SETest.StructuralExplainability.*"]

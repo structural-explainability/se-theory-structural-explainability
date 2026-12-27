@@ -1,0 +1,47 @@
+# ============================================================
+# Structural Explainability Vocabulary
+# se-theory-structural-explainability
+# ============================================================
+# Translations between theories. They introduce no new concept.
+
+schema = "se-vocabulary-registry-1"
+kind = "vocabulary"
+repo = "se-theory-structural-explainability"
+surface_module = "SE.StructuralExplainability"
+namespace = "SE.StructuralExplainability"
+
+[vocabulary.IdentityWorlds]
+order = 1
+id = "IdentityWorlds"
+name = "Identity worlds"
+lean_symbol = "SE.StructuralExplainability.identityWorlds"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "The admissible identity relations, taken as the admissible worlds."
+
+[vocabulary.SamenessClaim]
+order = 2
+id = "SamenessClaim"
+name = "Sameness claim"
+lean_symbol = "SE.StructuralExplainability.samenessClaim"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "The claim that x and y are the same individual."
+
+[vocabulary.AnswerObservation]
+order = 3
+id = "AnswerObservation"
+name = "Answer observation"
+lean_symbol = "SE.StructuralExplainability.answerObservation"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "The observation consisting of the answers to the queries in S."
+
+[vocabulary.NoObservation]
+order = 4
+id = "NoObservation"
+name = "No observation"
+lean_symbol = "SE.StructuralExplainability.noObservation"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.PersistenceAssurability"
+description = "The observation that reveals nothing. Only the commitments constrain the worlds."

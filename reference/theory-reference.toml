@@ -27,6 +27,7 @@ root_module = "SE"
 public_modules = [
     "SE",
     "SE.StructuralExplainability",
+    "SE.StructuralExplainability.PersistenceAssurability",
 ]
 
 test_modules = ["SETest"]
@@ -43,12 +44,12 @@ root = "data/structural-explainability"
 
 # === Surface-Kind Mapping ===
 #
-# The integration surface is pending. The theory currently declares no
-# types, predicates, theorems, or witnesses, so only its dependencies
-# are registered.
+# The theory declares integration theorems and the translations they use.
 
 [surface_kinds]
 dependency = "reference/dependency-registry.toml"
+vocabulary = "reference/structural-explainability-vocabulary.toml"
+theorem = "reference/structural-explainability-theorems.toml"
 
 # === Export Mapping ===
 #

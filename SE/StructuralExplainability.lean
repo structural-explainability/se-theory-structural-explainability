@@ -7,6 +7,7 @@ module -- shake: keep-all
 
 public import SE.NeutralSubstrate
 public import SE.IdentityRegimes
+public import SE.StructuralExplainability.PersistenceAssurability
 
 /-!
 # SE Theory: Structural Explainability
@@ -14,7 +15,8 @@ public import SE.IdentityRegimes
 Public root module for the Structural Explainability theory.
 
 This module re-exports the Neutral Substrate and Identity Regimes
-public surfaces on which the theory depends.
-It declares no definitions or theorems of its own.
-The integration surface is pending and is not part of this release.
+public surfaces on which the theory depends, and the theory's own
+integration theorems.
+
+`PersistenceAssurability` connects Persistence and Structural Assurability.
 -/

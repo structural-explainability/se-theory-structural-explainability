@@ -26,6 +26,20 @@
       "dependency_kind": "formal-theory",
       "required": true,
       "description": "Structural Explainability theory depends on the neutral substrate theory surface."
+    },
+    {
+      "id": "se-theory-persistence",
+      "target_repo": "se-theory-persistence",
+      "dependency_kind": "formal-theory",
+      "required": true,
+      "description": "Structural Explainability theory depends on the persistence theory surface for identity commitments and settlement by queries."
+    },
+    {
+      "id": "se-theory-structural-assurability",
+      "target_repo": "se-theory-structural-assurability",
+      "dependency_kind": "formal-theory",
+      "required": true,
+      "description": "Structural Explainability theory depends on the structural assurability theory surface for claims, observations, and resolution."
     }
   ]
 }

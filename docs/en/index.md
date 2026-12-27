@@ -28,6 +28,22 @@ Formal integration does not independently establish
 the scientific adequacy of the underlying identity criteria,
 referential assumptions, or their application to real-world systems.
 
+## Persistence and Structural Assurability
+
+Persistence studies what commitments require about whether two states are the same.
+Structural Assurability studies when evidence resolves a claim.
+The theorems in `SE.StructuralExplainability.PersistenceAssurability` connect them.
+
+- Queries guarantee settlement of whether two states are the same exactly when
+  their answers resolve that claim.
+- For consistent commitments, required, forbidden, and undetermined correspond to
+  decided true, decided false, and undetermined.
+- When the commitments leave sameness open, answers resolve it exactly when some
+  query joins the two states.
+
+These results assume that queries are fixed in advance and that answers are complete and truthful.
+The last result places no limit on the number of individuals.
+
 ## Scope
 
 Repository scope is defined in `SE_MANIFEST.toml`.
@@ -38,7 +54,6 @@ Repository exclusions are defined in `SE_MANIFEST.toml`.
 
 ## Import
 
-Working project.
-The public Lean import will be verified against
-the repository's source tree and `lakefile.toml`
-before being documented here.
+```lean
+import SE.StructuralExplainability
+```

@@ -11,6 +11,26 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Added
+
+- `PersistenceAssurability.lean`: the first integration theorems.
+  Settlement of a sameness claim in Persistence is claim resolution in
+  Structural Assurability, for admissible identity relations and answers to
+  sameness queries. The required, forbidden, and undetermined judgments
+  correspond as well, for consistent commitments.
+- Direct dependencies on Persistence v0.10.0 and
+  Structural Assurability v0.5.0.
+- Reference tables for the theorems and the translations they use.
+- `DECISIONS.md`.
+
+### Fixed
+
+- `README.md`: the documentation badge, the import, the repository to clone,
+  and the setup commands.
+- `docs/en/index.md`: the link to `DECISIONS.md`, which did not exist,
+  and the public import.
+- `CHANGELOG.md`: removed the link to a v0.1.0 release, which was never tagged.
+
 ---
 
 ## [0.4.0] - 2026-12-27
@@ -243,4 +263,3 @@ git push origin :refs/tags/vX.Y.Z
 [0.4.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.4.0
 [0.3.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.3.0
 [0.2.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.2.0
-[0.1.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.1.0

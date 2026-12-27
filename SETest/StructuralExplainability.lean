@@ -6,6 +6,7 @@ Authors: Denise M. Case
 module -- shake: keep-all
 
 import SE.StructuralExplainability
+import SETest.StructuralExplainability.PersistenceAssurability
 
 /-!
 # Structural Explainability Tests
