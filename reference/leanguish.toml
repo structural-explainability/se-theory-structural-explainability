@@ -1,0 +1,41 @@
+# ============================================================
+# reference/leanguish.toml
+# ============================================================
+# Introduction and starting points for the Leanguish pages.
+#
+# WHY: Say what motivates this repository and which names to read first.
+# REQ: Names MUST be full Lean names that the reference tables list.
+# OBS: Descriptions, readings, and dependencies come from their own sources.
+#      Do not repeat them here.
+# OBS: This file is optional, and so is each entry.
+
+schema = "se-leanguish"
+schema_version = "0.1.0"
+
+# === Introduction ===
+
+[overview]
+# Plain text. A blank line starts a new paragraph.
+introduction = """
+An explanation of why an entity is regarded as continuing, changing, or
+being replaced depends on the structural assumptions and identity criteria
+used in that judgment. Two engineering systems may describe the same
+maintenance event while reaching different conclusions about whether an
+installed component retains its identity.
+
+Structural Explainability theory is intended to integrate neutral structural
+foundations, identity regimes, and traceability, in order to investigate the
+conditions under which such explanations can be formally established. This
+repository currently brings together the Neutral Substrate and Identity
+Regimes theories. It does not yet declare definitions or theorems of its
+own.
+"""
+
+# === Reading Order ===
+
+[reading]
+# A few names to read first, in order.
+start = []
+
+# Other names that deserve emphasis.
+highlight = []
