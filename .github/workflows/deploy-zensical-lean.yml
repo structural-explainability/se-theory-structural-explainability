@@ -215,7 +215,7 @@ jobs:
           # directory named after the module's first component, so expose each
           # package's SE tree inside the other lib dirs before doc-gen4 runs.
           LIBS=("$GITHUB_WORKSPACE/.lake/build/lib/lean")
-          for p in neutral-substrate identity-regimes persistence; do
+          for p in neutral-substrate identity-regimes persistence structural-assurability; do
             LIBS+=("$GITHUB_WORKSPACE/.lake/packages/se-theory-$p/.lake/build/lib/lean")
           done
 
