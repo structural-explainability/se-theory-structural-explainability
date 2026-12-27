@@ -17,6 +17,10 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   updated after every push.
 - Introduction for the Leanguish pages, in `reference/leanguish.toml`.
 
+### Changed
+
+- Uses Neutral Substrate v0.14.0 and Identity Regimes v0.9.0.
+
 ### Planned
 
 - Investigate conditional integration of Identity Regimes with
