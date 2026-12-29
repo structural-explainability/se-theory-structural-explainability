@@ -11,6 +11,11 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Changed
+
+- The release procedure links to `CONTRIBUTING.md` in the organization's `.github`
+  repository.
+
 ---
 
 ## [0.6.0] - 2026-12-29
@@ -202,7 +207,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 ## Release Procedure (Required)
 
 Every theory uses the same steps, so they are kept in one place:
-[Releasing a Theory](https://github.com/structural-explainability/.github/blob/main/tools/README.md#releasing-a-theory).
+[Release Procedure](https://github.com/structural-explainability/.github/blob/main/CONTRIBUTING.md#release-procedure-maintainers).
 
 ## Only As Needed (delete a tag)
 
