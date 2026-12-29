@@ -13,6 +13,27 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ---
 
+## [0.6.0] - 2026-12-29
+
+### Changed
+
+- Updated Neutral Substrate to v0.15.0, Identity Regimes to v0.11.0, Persistence
+  to v0.11.0, Structural Assurability to v0.6.0, and Operational Identity to v0.4.0.
+- Updated Lean to v4.37.1 in the library and `lint/`, with Batteries v4.37.0
+  in `lint/`. Batteries has no v4.37.1 tag.
+- The lint driver imports `Batteries.Linter` in place of the deprecated
+  `Batteries.Tactic.Lint`, and no longer has a `module` header, which hid
+  theorem proofs from the linters. The list of linters is unchanged. One of
+  them, `unusedHavesSuffices`, finds nothing at present, because Batteries has
+  turned its test off.
+- Updated the shared project files with `pup-up`.
+- Docs deployment calls one shared workflow in the organization's `.github`
+  repository. It uses no caches, so that old files are never published.
+- The release procedure links to the one that every theory shares. Releases no
+  longer wait for the docs deployment.
+
+---
+
 ## [0.5.0] - 2026-12-27
 
 ### Added
@@ -180,85 +201,8 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## Release Procedure (Required)
 
-Follow these steps exactly when creating a new release.
-
-### One-Time Zenodo Authorization
-
-1. Sign in to Zenodo.
-2. Open your profile menu in the upper-right.
-3. Select GitHub.
-4. Click Sync now.
-5. Find structural-explainability/ this repo.
-6. Turn on the repository toggle/slider.
-7. Refresh the page and confirm it appears as enabled.
-8. Zenodo will ingest future GitHub Releases from this repo.
-
-### Task 1. Update release metadata (manual edits)
-
-1.1. CITATION.cff: update version and date-released
-1.2. lakefile.toml: update version
-1.3. CHANGELOG.md: add section, move unreleased entries, update links
-1.4. pyproject.toml: update version (near top of the file)
-
-### Task 2. Set Up and Validate
-
-Recommended on Windows. Keep tools updated and check Markdown (requires extra tooling).
-
-```shell
-git update-git-for-windows
-uv self update
-uvx pup-clean@latest
-uvx pup-clean@latest --delete
-npx markdownlint-cli2 --fix
-```
-
-Required. Update GitHub Actions and
-pin all action references to specific vx.y.z SHAs.
-Then audit the resulting GitHub configuration
-for security findings.
-Informational/ignored and some suppressed are fine.
-
-```shell
-uvx gha-tools@latest autoupdate --pin=all -s specific --write .github/workflows
-uvx zizmor@latest .github/
-```
-
-Always last. Get situated for release.
-If Mac/linux, use `bash sit.sh`.
-
-```shell
-./rel.ps1
-./sit.ps1
-uvx cffconvert --validate
-uvx --with packaging validate-pyproject pyproject.toml
-uvx se-manifest-schema validate-manifest --strict
-```
-
-Review all generated and modified files before committing.
-
-### Task 3. Commit, tag, push
-
-```shell
-git add -A
-git commit -m "Prep X.Y.Z"
-git push -u origin main
-```
-
-Verify actions run on GitHub. After success:
-
-```shell
-git tag vX.Y.Z -m "X.Y.Z"
-git push origin vX.Y.Z
-```
-
-### Task 4. After tagging, verify tag consistency
-
-```shell
-uvx --from se-manifest-schema se-manifest check-version --require-tag
-```
-
-Confirms CITATION.cff version matches the pushed git tag.
-Run this after `git push origin vX.Y.Z`; it will fail before that point.
+Every theory uses the same steps, so they are kept in one place:
+[Releasing a Theory](https://github.com/structural-explainability/.github/blob/main/tools/README.md#releasing-a-theory).
 
 ## Only As Needed (delete a tag)
 
@@ -269,7 +213,8 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.6.0...HEAD
+[0.6.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.6.0
 [0.5.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.5.0
 [0.4.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.4.0
 [0.3.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.3.0

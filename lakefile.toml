@@ -13,7 +13,7 @@
 # ============================================================
 
 name = "se-theory-structural-explainability"
-version = "0.5.0" # CUSTOM: Sets the current release version
+version = "0.6.0" # CUSTOM: Sets the current release version
 license = "Apache-2.0"
 
 # ============================================================
@@ -31,27 +31,27 @@ testDriver = "SETest"
 [[require]]
 name = "se-theory-neutral-substrate"
 git = "https://github.com/structural-explainability/se-theory-neutral-substrate"
-rev = "v0.14.0"
+rev = "v0.15.0"
 
 [[require]]
 name = "se-theory-identity-regimes"
 git = "https://github.com/structural-explainability/se-theory-identity-regimes"
-rev = "v0.10.0"
+rev = "v0.11.0"
 
 [[require]]
 name = "se-theory-persistence"
 git = "https://github.com/structural-explainability/se-theory-persistence"
-rev = "v0.10.0"
+rev = "v0.11.0"
 
 [[require]]
 name = "se-theory-structural-assurability"
 git = "https://github.com/structural-explainability/se-theory-structural-assurability"
-rev = "v0.5.0"
+rev = "v0.6.0"
 
 [[require]]
 name = "se-theory-operational-identity"
 git = "https://github.com/structural-explainability/se-theory-operational-identity"
-rev = "v0.2.0"
+rev = "v0.4.0"
 
 
 # ============================================================
