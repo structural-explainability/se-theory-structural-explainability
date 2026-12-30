@@ -106,6 +106,18 @@ symbols = [
 path = "SE/StructuralExplainability/CommonGroundAssurability.lean"
 reason = "Machine-checked correspondence between neutrality on a vocabulary in Common Ground and undetermined claims in Structural Assurability."
 
+[provides.formalization.neutral_substrate_assurability]
+kind = "lean-theorem-set"
+status = "canonical"
+symbols = [
+  "SE.StructuralExplainability.neutral_of_undeterminedAt",
+  "SE.StructuralExplainability.undeterminedAt_iff_forall_neutral",
+  "SE.StructuralExplainability.exists_undeterminedAt_atoms_and_not_neutral",
+  "SE.StructuralExplainability.exists_neutral_and_not_undeterminedAt",
+]
+path = "SE/StructuralExplainability/NeutralSubstrateAssurability.lean"
+reason = "Machine-checked connection between undetermined claims in Structural Assurability and substrate neutrality in Neutral Substrate."
+
 [scope]
 includes = [
   "structural explainability theorem integration",
@@ -114,6 +126,7 @@ includes = [
   "correspondence between persistence judgments and claim resolution by evidence",
   "correspondence between operational identity judgments and claim resolution by evidence",
   "correspondence between neutrality on a vocabulary and undetermined claims",
+  "undetermined claims as a condition for substrate neutrality",
   "non-collapse structure across regimes and transformations",
   "formal alignment between theory repos and downstream contract artifacts",
   "machine-checked Lean theorems",

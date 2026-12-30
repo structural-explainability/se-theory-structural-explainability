@@ -171,3 +171,39 @@ lean_symbol = "SE.StructuralExplainability.exists_undeterminedAt_atoms_and_not_n
 lean_kind = "theorem"
 source_module = "SE.StructuralExplainability.CommonGroundAssurability"
 description = "Some framework leaves every atom undetermined and is still not neutral."
+
+[theorem.NeutralOfUndeterminedAt]
+order = 19
+id = "NeutralOfUndeterminedAt"
+name = "Undetermined formulas make a substrate neutral"
+lean_symbol = "SE.StructuralExplainability.neutral_of_undeterminedAt"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.NeutralSubstrateAssurability"
+description = "A substrate whose commitments are satisfiable and lie in a finite vocabulary is neutral when every admissible framework leaves undetermined every formula over that vocabulary that is true under some valuation and false under another."
+
+[theorem.UndeterminedAtIffForallNeutral]
+order = 20
+id = "UndeterminedAtIffForallNeutral"
+name = "The condition is exact for a whole vocabulary"
+lean_symbol = "SE.StructuralExplainability.undeterminedAt_iff_forall_neutral"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.NeutralSubstrateAssurability"
+description = "For a finite vocabulary, every admissible framework leaves undetermined every formula over it that is true under some valuation and false under another, exactly when every substrate with satisfiable commitments over the vocabulary is neutral."
+
+[theorem.ExistsUndeterminedAtAtomsAndNotNeutral]
+order = 21
+id = "ExistsUndeterminedAtAtomsAndNotNeutral"
+name = "Undetermined atoms do not make a substrate neutral"
+lean_symbol = "SE.StructuralExplainability.exists_undeterminedAt_atoms_and_not_neutral"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.NeutralSubstrateAssurability"
+description = "Some substrate with satisfiable commitments is not neutral, although every admissible framework leaves every atom undetermined."
+
+[theorem.ExistsNeutralAndNotUndeterminedAt]
+order = 22
+id = "ExistsNeutralAndNotUndeterminedAt"
+name = "A neutral substrate with a settled atom"
+lean_symbol = "SE.StructuralExplainability.exists_neutral_and_not_undeterminedAt"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.NeutralSubstrateAssurability"
+description = "Some substrate is neutral although an admissible framework settles an atom that its commitments use."

@@ -43,6 +43,7 @@ start = [
     "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins",
     "SE.StructuralExplainability.claimResolvedBy_values_iff_not_undetermined",
     "SE.StructuralExplainability.neutralOn_iff_undeterminedAt",
+    "SE.StructuralExplainability.neutral_of_undeterminedAt",
 ]
 
 # Other names that deserve emphasis.

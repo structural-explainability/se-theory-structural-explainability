@@ -7,6 +7,7 @@ module -- shake: keep-all
 
 import SE.StructuralExplainability
 import SETest.StructuralExplainability.CommonGroundAssurability
+import SETest.StructuralExplainability.NeutralSubstrateAssurability
 import SETest.StructuralExplainability.OperationalIdentityAssurability
 import SETest.StructuralExplainability.PersistenceAssurability
 

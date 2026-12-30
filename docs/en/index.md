@@ -83,6 +83,22 @@ with Structural Assurability.
 These results hold for classical propositional logic.
 They concern what a framework settles before any evidence is observed.
 
+## Neutral Substrate and Structural Assurability
+
+Neutral Substrate studies when a substrate is neutral relative to its admissible frameworks.
+That is a different notion from a framework that is neutral on a vocabulary.
+The theorems in `SE.StructuralExplainability.NeutralSubstrateAssurability` connect
+undetermined claims with a neutral substrate, for a finite vocabulary.
+
+- If every admissible framework leaves undetermined every formula over the vocabulary
+  that logic alone does not settle, then a substrate with satisfiable commitments
+  over that vocabulary is neutral.
+- The condition is exact for the vocabulary as a whole: it holds exactly when
+  every such substrate is neutral.
+- It is not necessary for one substrate. A substrate that says "A or B" is neutral
+  relative to a framework that says A.
+- Leaving each atom undetermined is not enough.
+
 ## Scope
 
 Repository scope is defined in `SE_MANIFEST.toml`.

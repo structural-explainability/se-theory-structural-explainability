@@ -11,6 +11,14 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+### Added
+
+- `NeutralSubstrateAssurability.lean`: if every admissible framework leaves
+  undetermined every formula over a finite vocabulary that logic alone does not
+  settle, then a substrate with satisfiable commitments over that vocabulary is
+  neutral. The condition is exact for the vocabulary as a whole. It is not
+  necessary for a single substrate, and undetermined atoms are not enough.
+
 ---
 
 ## [0.7.0] - 2026-12-29

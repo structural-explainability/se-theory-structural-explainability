@@ -64,6 +64,22 @@ Both definitions are kept, for the same reason as above.
 so that this theory adds no concept of its own.
 For infinite vocabularies, only the direction from neutral to undetermined is proved.
 
+## Neutral Substrate and Structural Assurability
+
+This connection follows from two results that were already proved:
+Common Ground's `neutral_of_neutralOn` and this theory's `neutralOn_iff_undeterminedAt`.
+
+The theorem does not assume that admissible frameworks are satisfiable.
+Admissibility already requires consistency, and in Common Ground's logic
+a consistent framework is satisfiable.
+
+"Neutral" describes a substrate in Neutral Substrate, and a framework on a vocabulary
+in Common Ground. Statements about these results say which one is meant.
+
+The condition concerns every admissible framework and every formula over the vocabulary.
+Do not cite it as necessary for a single substrate:
+`exists_neutral_and_not_undeterminedAt` is a counterexample.
+
 ## Traceability
 
 Traceability from claims to formal sources is provided by the reference
