@@ -144,3 +144,30 @@ lean_symbol = "SE.StructuralExplainability.claimResolvedBy_values_iff_not_undete
 lean_kind = "theorem"
 source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
 description = "Looking at the values of any chosen records is guaranteed to resolve whether x and y are the same exactly when the commitments do not leave it undetermined. The choice of records makes no difference."
+
+[theorem.UndeterminedAtOfNeutralOn]
+order = 16
+id = "UndeterminedAtOfNeutralOn"
+name = "Neutrality leaves formulas undetermined"
+lean_symbol = "SE.StructuralExplainability.undeterminedAt_of_neutralOn"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.CommonGroundAssurability"
+description = "A framework that is neutral on a vocabulary leaves undetermined every formula over that vocabulary that is true under some valuation and false under another."
+
+[theorem.NeutralOnIffUndeterminedAt]
+order = 17
+id = "NeutralOnIffUndeterminedAt"
+name = "Neutral means formulas are undetermined"
+lean_symbol = "SE.StructuralExplainability.neutralOn_iff_undeterminedAt"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.CommonGroundAssurability"
+description = "A satisfiable framework is neutral on a finite vocabulary exactly when it leaves undetermined every formula over that vocabulary that is true under some valuation and false under another."
+
+[theorem.ExistsUndeterminedAtAtomsAndNotNeutralOn]
+order = 18
+id = "ExistsUndeterminedAtAtomsAndNotNeutralOn"
+name = "Undetermined atoms are not enough"
+lean_symbol = "SE.StructuralExplainability.exists_undeterminedAt_atoms_and_not_neutralOn"
+lean_kind = "theorem"
+source_module = "SE.StructuralExplainability.CommonGroundAssurability"
+description = "Some framework leaves every atom undetermined and is still not neutral."

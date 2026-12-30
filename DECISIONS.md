@@ -48,6 +48,22 @@ That is what allows a statement about every possible choice of records.
 
 Both definitions are kept, for the same reason as above.
 
+## Common Ground and Structural Assurability
+
+Common Ground defines when a framework is neutral on a vocabulary.
+Structural Assurability defines when a claim is undetermined.
+Here the worlds are the valuations that satisfy a framework, the claim is that
+a formula is true, and nothing is observed.
+
+For a finite vocabulary and a satisfiable framework, the two correspond.
+The correspondence is about every formula over the vocabulary, not only its atoms:
+a framework can leave each atom undetermined and still rule out a combination.
+
+Both definitions are kept, for the same reason as above.
+"True under some valuation and false under another" is stated in full in each theorem,
+so that this theory adds no concept of its own.
+For infinite vocabularies, only the direction from neutral to undetermined is proved.
+
 ## Traceability
 
 Traceability from claims to formal sources is provided by the reference

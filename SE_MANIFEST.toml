@@ -42,6 +42,7 @@ required = [
   { repository = "se-theory-persistence", kind = "semantic" },
   { repository = "se-theory-structural-assurability", kind = "semantic" },
   { repository = "se-theory-operational-identity", kind = "semantic" },
+  { repository = "se-theory-common-ground", kind = "semantic" },
 ]
 
 # Optional upstream repository dependencies.
@@ -94,6 +95,17 @@ symbols = [
 path = "SE/StructuralExplainability/OperationalIdentityAssurability.lean"
 reason = "Machine-checked correspondence between judgments of sameness from observed values in Operational Identity and claim resolution in Structural Assurability."
 
+[provides.formalization.common_ground_assurability]
+kind = "lean-theorem-set"
+status = "canonical"
+symbols = [
+  "SE.StructuralExplainability.undeterminedAt_of_neutralOn",
+  "SE.StructuralExplainability.neutralOn_iff_undeterminedAt",
+  "SE.StructuralExplainability.exists_undeterminedAt_atoms_and_not_neutralOn",
+]
+path = "SE/StructuralExplainability/CommonGroundAssurability.lean"
+reason = "Machine-checked correspondence between neutrality on a vocabulary in Common Ground and undetermined claims in Structural Assurability."
+
 [scope]
 includes = [
   "structural explainability theorem integration",
@@ -101,6 +113,7 @@ includes = [
   "integration of neutral substrate and identity-regime theory",
   "correspondence between persistence judgments and claim resolution by evidence",
   "correspondence between operational identity judgments and claim resolution by evidence",
+  "correspondence between neutrality on a vocabulary and undetermined claims",
   "non-collapse structure across regimes and transformations",
   "formal alignment between theory repos and downstream contract artifacts",
   "machine-checked Lean theorems",

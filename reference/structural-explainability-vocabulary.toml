@@ -81,3 +81,30 @@ lean_symbol = "SE.StructuralExplainability.observedValues"
 lean_kind = "abbrev"
 source_module = "SE.StructuralExplainability.OperationalIdentityAssurability"
 description = "The values in a partial observation, for the records that were observed."
+
+[vocabulary.FrameworkWorlds]
+order = 9
+id = "FrameworkWorlds"
+name = "Framework worlds"
+lean_symbol = "SE.StructuralExplainability.frameworkWorlds"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.CommonGroundAssurability"
+description = "The valuations that satisfy a framework, taken as the admissible worlds."
+
+[vocabulary.FormulaClaim]
+order = 10
+id = "FormulaClaim"
+name = "Formula claim"
+lean_symbol = "SE.StructuralExplainability.formulaClaim"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.CommonGroundAssurability"
+description = "The claim that a formula is true."
+
+[vocabulary.NoEvidence]
+order = 11
+id = "NoEvidence"
+name = "No evidence"
+lean_symbol = "SE.StructuralExplainability.noEvidence"
+lean_kind = "abbrev"
+source_module = "SE.StructuralExplainability.CommonGroundAssurability"
+description = "The observation that reveals nothing. Only the framework constrains the worlds."

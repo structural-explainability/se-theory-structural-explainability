@@ -2,6 +2,17 @@
  "packagesDir": ".lake/packages",
  "packages":
  [{"url":
+   "https://github.com/structural-explainability/se-theory-common-ground",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "0f616bc44f15d076facc4a33fc653df6a5e94131",
+   "name": "«se-theory-common-ground»",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "v0.4.0",
+   "inherited": false,
+   "configFile": "lakefile.toml"},
+  {"url":
    "https://github.com/structural-explainability/se-theory-operational-identity",
    "type": "git",
    "subDir": null,

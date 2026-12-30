@@ -65,6 +65,24 @@ They do not assume that matching values imply identity,
 and they place no limit on the number of individuals.
 Under other assumptions the limit may not hold.
 
+## Common Ground and Structural Assurability
+
+Common Ground studies when a framework is neutral on a vocabulary.
+A neutral framework permits every valuation of that vocabulary.
+The theorems in `SE.StructuralExplainability.CommonGroundAssurability` connect it
+with Structural Assurability.
+
+- A framework that is neutral on a vocabulary leaves undetermined every formula
+  over that vocabulary that logic alone does not settle.
+- For a finite vocabulary and a satisfiable framework, that is exactly what
+  neutrality means.
+- Leaving each single claim undetermined is not enough.
+  A framework that says only "not both A and B" leaves A undetermined and B undetermined,
+  but it is not neutral.
+
+These results hold for classical propositional logic.
+They concern what a framework settles before any evidence is observed.
+
 ## Scope
 
 Repository scope is defined in `SE_MANIFEST.toml`.

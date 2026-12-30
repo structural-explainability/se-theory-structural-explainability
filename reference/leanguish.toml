@@ -29,8 +29,9 @@ conditions under which such explanations can be formally established. This
 repository brings together the Neutral Substrate and Identity Regimes
 theories. Its integration theorems connect Structural Assurability, which
 studies when evidence resolves a claim, with Persistence, which studies what
-commitments require about sameness, and with Operational Identity, which
-studies what the observed values of records establish about sameness.
+commitments require about sameness, with Operational Identity, which studies
+what the observed values of records establish about sameness, and with Common
+Ground, which studies when a framework is neutral on a vocabulary.
 """
 
 # === Reading Order ===
@@ -41,6 +42,7 @@ start = [
     "SE.StructuralExplainability.guaranteesSettlement_iff_claimResolvedBy",
     "SE.StructuralExplainability.claimResolvedBy_iff_exists_joins",
     "SE.StructuralExplainability.claimResolvedBy_values_iff_not_undetermined",
+    "SE.StructuralExplainability.neutralOn_iff_undeterminedAt",
 ]
 
 # Other names that deserve emphasis.

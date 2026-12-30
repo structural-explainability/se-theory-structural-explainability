@@ -7,6 +7,7 @@ module -- shake: keep-all
 
 public import SE.NeutralSubstrate
 public import SE.IdentityRegimes
+public import SE.StructuralExplainability.CommonGroundAssurability
 public import SE.StructuralExplainability.OperationalIdentityAssurability
 public import SE.StructuralExplainability.PersistenceAssurability
 
@@ -22,4 +23,5 @@ integration theorems.
 `PersistenceAssurability` connects Persistence and Structural Assurability.
 `OperationalIdentityAssurability` connects Operational Identity and
 Structural Assurability.
+`CommonGroundAssurability` connects Common Ground and Structural Assurability.
 -/

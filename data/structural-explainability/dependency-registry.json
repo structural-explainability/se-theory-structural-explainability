@@ -14,6 +14,13 @@
       "description": "Structural Explainability theory declares repository conformance through the shared SE manifest schema."
     },
     {
+      "id": "se-theory-common-ground",
+      "target_repo": "se-theory-common-ground",
+      "dependency_kind": "formal-theory",
+      "required": true,
+      "description": "Structural Explainability theory depends on the common ground theory surface for frameworks that are neutral on a vocabulary."
+    },
+    {
       "id": "se-theory-identity-regimes",
       "target_repo": "se-theory-identity-regimes",
       "dependency_kind": "formal-theory",

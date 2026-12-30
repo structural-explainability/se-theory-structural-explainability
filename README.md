@@ -22,6 +22,7 @@ theorems, traceability relationships, and system-level structural invariants.
 - Persistence defines what commitments require about sameness
 - StructuralAssurability defines when evidence resolves a claim
 - OperationalIdentity defines what observed record values establish about sameness
+- CommonGround defines when a framework is neutral on a vocabulary
 - StructuralExplainability composes them into system-level theorems
 
 ## Scope

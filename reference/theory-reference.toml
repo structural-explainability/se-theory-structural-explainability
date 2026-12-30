@@ -27,6 +27,7 @@ root_module = "SE"
 public_modules = [
     "SE",
     "SE.StructuralExplainability",
+    "SE.StructuralExplainability.CommonGroundAssurability",
     "SE.StructuralExplainability.OperationalIdentityAssurability",
     "SE.StructuralExplainability.PersistenceAssurability",
 ]

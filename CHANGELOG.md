@@ -11,6 +11,18 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 
 ## [Unreleased]
 
+---
+
+## [0.7.0] - 2026-12-29
+
+### Added
+
+- `CommonGroundAssurability.lean`: neutrality on a vocabulary in Common Ground
+  corresponds to undetermined claims in Structural Assurability, for finite
+  vocabularies and satisfiable frameworks. Leaving every atom undetermined is
+  not enough for neutrality.
+- Direct dependency on Common Ground v0.4.0.
+
 ### Changed
 
 - The release procedure links to `CONTRIBUTING.md` in the organization's `.github`
@@ -218,7 +230,8 @@ git push origin :refs/tags/vX.Y.Z
 
 ## Links
 
-[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.6.0...HEAD
+[Unreleased]: https://github.com/structural-explainability/se-theory-structural-explainability/compare/v0.7.0...HEAD
+[0.7.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.7.0
 [0.6.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.6.0
 [0.5.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.5.0
 [0.4.0]: https://github.com/structural-explainability/se-theory-structural-explainability/releases/tag/v0.4.0
